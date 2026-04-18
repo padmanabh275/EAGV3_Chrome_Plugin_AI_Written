@@ -1,0 +1,217 @@
+@import "../theme-vars.css";
+
+:root {
+  font-family: var(--font-sans);
+  font-size: 13px;
+}
+
+body {
+  margin: 0;
+  padding: 20px 22px 28px;
+  max-width: 960px;
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+h1 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+fieldset {
+  margin: 14px 0;
+  padding: 14px 16px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: color-mix(in oklab, var(--bg-elevated) 88%, var(--accent-orange) 12%);
+  box-shadow: var(--shadow-card);
+}
+
+legend {
+  font-weight: 700;
+  color: var(--accent-orange-deep);
+  padding: 0 8px;
+}
+
+label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px solid var(--border-soft);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--accent-teal-bright);
+  box-shadow: 0 0 0 3px var(--ring-focus);
+}
+
+textarea.code {
+  min-height: 90px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+
+.toolbar {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.toolbar button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  border: none;
+  transition: transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+.toolbar button:first-child {
+  background: var(--gradient-primary);
+  background-color: var(--accent-orange);
+  color: #fff;
+  border: 1px solid color-mix(in oklab, var(--accent-orange-deep) 65%, #000);
+  box-shadow: var(--shadow-cta);
+}
+
+.toolbar button:first-child:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-cta), 0 0 20px color-mix(in oklab, var(--accent-orange) 40%, transparent);
+}
+
+.toolbar button:nth-child(2),
+.toolbar button:nth-child(3) {
+  background: color-mix(in oklab, var(--accent-teal-bright) 10%, var(--bg-elevated));
+  color: var(--text-primary);
+  border: 2px solid color-mix(in oklab, var(--accent-teal-bright) 50%, var(--border-warm));
+}
+
+.toolbar button:nth-child(2):hover,
+.toolbar button:nth-child(3):hover {
+  background: color-mix(in oklab, var(--accent-teal-bright) 18%, var(--bg-elevated));
+  border-color: var(--accent-teal-bright);
+  transform: translateY(-1px);
+}
+
+/* Trim key helper (direct child of #root) */
+#root > button[type="button"] {
+  margin-bottom: 12px;
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px dashed color-mix(in oklab, var(--accent-orange) 55%, var(--border-warm));
+  background: color-mix(in oklab, var(--accent-orange) 8%, var(--bg-elevated));
+  color: var(--text-primary);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+#root > button[type="button"]:hover {
+  border-style: solid;
+  border-color: var(--accent-orange);
+  background: color-mix(in oklab, var(--accent-orange) 14%, var(--bg-elevated));
+}
+
+.key-hint {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin: 4px 0 8px;
+  max-width: 42rem;
+}
+
+.options-intro {
+  line-height: 1.55;
+  margin: 0 0 14px;
+  color: var(--text-muted);
+}
+
+.options-callout {
+  border: 1px solid var(--border-warm);
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: linear-gradient(
+    135deg,
+    color-mix(in oklab, var(--accent-orange) 12%, var(--bg-elevated)) 0%,
+    color-mix(in oklab, var(--accent-teal-bright) 8%, var(--bg-elevated)) 100%
+  );
+  box-shadow: var(--shadow-card);
+}
+
+.options-step-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0 0 10px;
+  color: var(--accent-orange-deep);
+}
+
+.options-advanced {
+  margin-top: 16px;
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 10px 14px;
+  background: color-mix(in oklab, var(--bg-elevated) 90%, var(--accent-orange) 10%);
+}
+
+.options-advanced > summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--accent-orange-deep);
+}
+
+.options-advanced > summary:hover {
+  color: var(--accent-orange-hot);
+}
+
+.options-adv-note {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 8px 0 10px;
+  line-height: 1.45;
+}
+
+input.toggle {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--accent-orange-deep);
+  cursor: pointer;
+}
+
+#options-status {
+  flex: 1 1 160px;
+  margin-left: 10px;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  min-width: 0;
+}

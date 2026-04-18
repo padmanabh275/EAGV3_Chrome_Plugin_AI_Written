@@ -1,0 +1,59 @@
+/**
+ * Orange-forward palette + teal accents (complementary, high energy).
+ * Tuned for both light and dark system themes.
+ */
+:root {
+  color-scheme: light dark;
+
+  --font-sans: system-ui, "Segoe UI", "DM Sans", Roboto, sans-serif;
+
+  /* Light — warm paper + citrus */
+  --bg-page: #fff5eb;
+  --bg-elevated: #ffffff;
+  --bg-card: linear-gradient(160deg, #fffdfb 0%, #fff0e4 100%);
+  --bg-input: #ffffff;
+  --text-primary: #1a120c;
+  --text-muted: #6b5346;
+  --accent-orange: #f97316;
+  --accent-orange-hot: #ff6b2c;
+  --accent-orange-deep: #ea580c;
+  --accent-coral: #ff7b54;
+  --accent-teal: #0f766e;
+  --accent-teal-bright: #14b8a6;
+  --accent-teal-glow: #2dd4bf;
+  --border-warm: #ffd0b8;
+  --border-soft: rgba(249, 115, 22, 0.35);
+  --ring-focus: rgba(20, 184, 166, 0.55);
+
+  --gradient-primary: linear-gradient(125deg, var(--accent-orange-hot) 0%, var(--accent-orange) 42%, var(--accent-coral) 100%);
+  --gradient-shine: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0) 50%);
+  --shadow-cta: 0 4px 18px rgba(234, 88, 12, 0.35), 0 2px 6px rgba(249, 115, 22, 0.2);
+  --shadow-card: 0 6px 24px rgba(249, 115, 22, 0.12), 0 2px 8px rgba(15, 118, 110, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark — ember + midnight teal */
+    --bg-page: #0d0806;
+    --bg-elevated: #18100c;
+    --bg-card: linear-gradient(165deg, #1c120e 0%, #140d0a 100%);
+    --bg-input: #221510;
+    --text-primary: #fff5eb;
+    --text-muted: #c4a89a;
+    --accent-orange: #fb923c;
+    --accent-orange-hot: #fdba74;
+    --accent-orange-deep: #f97316;
+    --accent-coral: #ff8a65;
+    --accent-teal: #2dd4bf;
+    --accent-teal-bright: #5eead4;
+    --accent-teal-glow: #99f6e4;
+    --border-warm: rgba(251, 146, 60, 0.45);
+    --border-soft: rgba(251, 146, 60, 0.28);
+    --ring-focus: rgba(94, 234, 212, 0.5);
+
+    --gradient-primary: linear-gradient(125deg, #ff8a3c 0%, #f97316 40%, #ea580c 100%);
+    --gradient-shine: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 45%);
+    --shadow-cta: 0 4px 28px rgba(251, 146, 60, 0.35), 0 0 40px rgba(234, 88, 12, 0.12);
+    --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(251, 146, 60, 0.12);
+  }
+}

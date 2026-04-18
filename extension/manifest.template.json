@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Is this page AI-written?",
+  "version": "0.1.1",
+  "description": "One-click scan of the page you are on: plain-language summary plus optional details.",
+  "permissions": ["storage", "sidePanel", "activeTab", "scripting", "tabs"],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*"],
+  "host_permissions": ["https://api.openai.com/*"],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Scan this page for AI-style writing"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
